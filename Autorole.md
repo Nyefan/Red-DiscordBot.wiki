@@ -11,7 +11,7 @@ Example: `!autorole`
     !autorole toggle
 Toggles the ability to auto add a specific role to someone.
 
-Example: `!autorole toggle'
+Example: `!autorole toggle`
 
 #role
 
