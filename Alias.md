@@ -1,6 +1,10 @@
 #aliaslist
 
+    !aliaslist
+
 Shows a list of aliased commands, if any exist.
+
+Example: `!aliaslist`
 
 #add
 
