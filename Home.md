@@ -2,11 +2,15 @@
 
 ##[[Alias|Alias]]
 
-[[aliaslist|Alias/#aliaslist]]
-[[add|Alias/#add]]
-[[del|Alias/#del]]
-[[show|Alias/#show]]
-[[help|Alias/#help]]
+[[aliaslist|Alias#aliaslist]]
+
+[[add|Alias#add]]
+
+[[del|Alias#del]]
+
+[[show|Alias#show]]
+
+[[help|Alias#help]]
 
 ##Audio
 
