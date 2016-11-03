@@ -1,8 +1,12 @@
 #Modules
 
-##Alias
+##[[Alias|Alias]]
 
-[[aliaslist|aliaslist]]
+[[aliaslist|Alias/#aliaslist]]
+[[add|Alias/#add]]
+[[del|Alias/#del]]
+[[show|Alias/#show]]
+[[help|Alias/#help]]
 
 ##Audio
 
