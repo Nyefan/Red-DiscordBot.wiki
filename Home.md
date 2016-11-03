@@ -14,7 +14,12 @@
 
 ##Audio
 
-##Autorole
+##[[Autorole|Autorole]]
+
+[[toggle|Autorole#toggle]]
+
+[[role|Autorole#role]]
+
 
 ##Bartender
 
