@@ -1,3 +1,3 @@
 #Known Undocumented modules
 
-##modset
+audio.py, bartender.py, buyrole.py, casino.py, cleverbot.py, coupon.py, customcom.py, dicetable.py, downloader.py, duel.py, economy.py, fishinsult.py, fourinarow.py, games.py, geico.py, general.py, google.py, hearthstone.py, heist.py, horoscope.py, ign.py, image.py, imdb.py, lastfm.py, lenny.py, lol.py, memes.py, mod.py, moji.py, owner.py, penis.py, permissions.py, pokedex.py, pony.py, rating.py, remindme.py, roulette.py, runescape.py, russianroulette.py, scheduler.py, shop.py, statistics.py, steams.py, survey.py, ticketsystem.py trigger.py, welcome.py, wikia.py
