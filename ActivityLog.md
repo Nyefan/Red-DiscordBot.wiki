@@ -1,10 +1,18 @@
-#Options
+#logset
+
+###Options
 
 @checks.is_owner()
 
 pass_context = True
 
-#dm
+###Usage
+
+    !logset <command> [command_options]
+
+Change activity log settings.
+
+* #dm
 
 ###Usage
 
@@ -12,7 +20,7 @@ pass_context = True
 
 Log direct messages?
 
-#everything
+* #everything
 
 ###Usage
 
@@ -20,7 +28,7 @@ Log direct messages?
 
 Global override for all logging.
 
-#channel
+* #channel
 
 ###Options
 
@@ -32,7 +40,7 @@ pass_context=True, no_pm=True
 
 Sets channel logging on or off.  Optional channel parameter. To enable or disable all channels at once, use `!logset server`.
 
-#default
+* #default
 
 ###Usage
 
@@ -40,7 +48,7 @@ Sets channel logging on or off.  Optional channel parameter. To enable or disabl
 
 Sets whether logging is on or off where unset.  Server overrides, global override, and attachments don't use this.
 
-#server
+* #server
 
 ###Options
 
@@ -52,7 +60,7 @@ pass_context=True, no_pm=True
 
 Sets logging on or off for all channels and server events.
 
-#attachments
+* #attachments
 
 ###Usage
 
@@ -62,7 +70,7 @@ Download message attachments?
 
 __I haven't examined this yet to make sure it's safe!!!__
 
-#events
+* #events
 
 ###Options
 
