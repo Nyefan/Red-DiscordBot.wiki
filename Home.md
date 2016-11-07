@@ -2,6 +2,8 @@
 
 ##[[ActivityLog|ActivityLog]]
 
+###[[logset|ActivityLog#logset]]
+
 [[dm|ActivityLog#dm]]
 
 [[everything|ActivityLog#everything]]
