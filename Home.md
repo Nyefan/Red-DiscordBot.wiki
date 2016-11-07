@@ -1,5 +1,21 @@
 #Modules
 
+##[[ActivityLog|ActivityLog]]
+
+[[dm|ActivityLog#dm]]
+
+[[everything|ActivityLog#everything]]
+
+[[channel|ActivityLog#channel]]
+
+[[default|ActivityLog#default]]
+
+[[server|ActivityLog#server]]
+
+[[attachments|ActivityLog#attachments]]
+
+[[events|ActivityLog#events]]
+
 ##[[Alias|Alias]]
 
 [[aliaslist|Alias#aliaslist]]
