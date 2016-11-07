@@ -30,7 +30,7 @@ pass_context=True, no_pm=True
 
     !logset channel <on_off> [channel]
 
-Sets channel logging on or off.  Optional channel parameter. To enable or disable all channels at once, use `logset server`.
+Sets channel logging on or off.  Optional channel parameter. To enable or disable all channels at once, use `!logset server`.
 
 #default
 
