@@ -4,31 +4,31 @@
 
 ###[[logset|ActivityLog#logset]]
 
-[[dm|ActivityLog#dm]]
+* [[dm|ActivityLog#dm]]
 
-[[everything|ActivityLog#everything]]
+* [[everything|ActivityLog#everything]]
 
-[[channel|ActivityLog#channel]]
+* [[channel|ActivityLog#channel]]
 
-[[default|ActivityLog#default]]
+* [[default|ActivityLog#default]]
 
-[[server|ActivityLog#server]]
+* [[server|ActivityLog#server]]
 
-[[attachments|ActivityLog#attachments]]
+* [[attachments|ActivityLog#attachments]]
 
-[[events|ActivityLog#events]]
+* [[events|ActivityLog#events]]
 
 ##[[Alias|Alias]]
 
-[[aliaslist|Alias#aliaslist]]
+* [[aliaslist|Alias#aliaslist]]
 
-[[add|Alias#add]]
+* [[add|Alias#add]]
 
-[[del|Alias#del]]
+* [[del|Alias#del]]
 
-[[show|Alias#show]]
+* [[show|Alias#show]]
 
-[[help|Alias#help]]
+* [[help|Alias#help]]
 
 ##Audio
 
