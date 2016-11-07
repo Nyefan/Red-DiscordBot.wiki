@@ -6,7 +6,7 @@ pass_context = True
 
 #dm
 
-##Usage
+###Usage
 
     !logset dm [on_off]
 
@@ -14,17 +14,19 @@ Log direct messages?
 
 #everything
 
+###Usage
+
     !logset everything [on_off]
 
 Global override for all logging.
 
 #channel
 
-##Options
+###Options
 
 pass_context=True, no_pm=True
 
-##Usage
+###Usage
 
     !logset channel <on_off> [channel]
 
@@ -32,7 +34,7 @@ Sets channel logging on or off.  Optional channel parameter. To enable or disabl
 
 #default
 
-##Usage
+###Usage
 
     !logset default [on_off]
 
@@ -40,11 +42,11 @@ Sets whether logging is on or off where unset.  Server overrides, global overrid
 
 #server
 
-##Options
+###Options
 
 pass_context=True, no_pm=True
 
-##Usage
+###Usage
 
     !logset server <on_off>
 
@@ -52,7 +54,7 @@ Sets logging on or off for all channels and server events.
 
 #attachments
 
-##Usage
+###Usage
 
     !logset attachments [on_off]
 
@@ -62,11 +64,11 @@ __I haven't examined this yet to make sure it's safe!!!__
 
 #events
 
-##Options
+###Options
 
 pass_context=True, no_pm=True
 
-##Usage
+###Usage
 
     !logset events <on_off>
 
