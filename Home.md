@@ -20,7 +20,9 @@
 
 ##[[Alias|Alias]]
 
-* [[aliaslist|Alias#aliaslist]]
+###[[aliaslist|Alias#aliaslist]]
+
+###[[alias|Alias#alias]]
 
 * [[add|Alias#add]]
 
